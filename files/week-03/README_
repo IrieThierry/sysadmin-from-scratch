@@ -1,0 +1,25 @@
+# Semaine 3 : Paquets et Services
+
+## 🎯 Objectifs
+- Installer/mettre à jour paquets avec apt
+- Comprendre systemd et services
+- Créer et activer un service custom
+
+## 📖 Concepts clés
+### Paquets (apt)
+- `apt update` : refresh liste paquets
+- `apt install pkg` : installer
+- `apt remove pkg` : supprimer
+
+### systemd
+- `/etc/systemd/system/` : services custom
+- `systemctl start/stop/status service`
+- `journalctl -u service` : logs du service
+
+## 📝 Exercices (45–60 min)
+[Voir exercices.md]
+
+## ✅ Checklist
+- [ ] Exercice 1 :  NGINX installé et actif
+- [ ] Exercice 2 : Service Python créé
+- [ ] Exercice 3 :  Logs visualisés
